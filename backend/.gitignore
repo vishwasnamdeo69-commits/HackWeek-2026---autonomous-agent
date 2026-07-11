@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+data/history.json
+data/screenshots/*
+!data/screenshots/.gitkeep
+*.log
